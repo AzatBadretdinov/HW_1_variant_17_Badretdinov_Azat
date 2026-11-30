@@ -1,0 +1,31 @@
+EVENT 1 [ms=5] LISTEN host=127.0.0.1 port=56487 students=6 teachers=2 tickets=6 queue=3 seed=17 unit_ms=10
+EVENT 2 [ms=20] ПОДКЛЮЧЕНИЕ role=WATCH id=0
+EVENT 3 [ms=26] ПОДКЛЮЧЕНИЕ role=TEACHER id=1
+EVENT 4 [ms=31] ПОДКЛЮЧЕНИЕ role=TEACHER id=2
+EVENT 5 [ms=39] БИЛЕТ student=1 ticket=4 preparation=2
+EVENT 6 [ms=40] ПОДКЛЮЧЕНИЕ role=STUDENT id=1
+EVENT 7 [ms=44] БИЛЕТ student=2 ticket=6 preparation=3
+EVENT 8 [ms=46] ПОДКЛЮЧЕНИЕ role=STUDENT id=2
+EVENT 9 [ms=51] БИЛЕТ student=3 ticket=3 preparation=2
+EVENT 10 [ms=52] ПОДКЛЮЧЕНИЕ role=STUDENT id=3
+EVENT 11 [ms=64] БИЛЕТ student=4 ticket=5 preparation=4
+EVENT 12 [ms=66] ПОДКЛЮЧЕНИЕ role=STUDENT id=4
+EVENT 13 [ms=70] ГОТОВ student=1
+EVENT 14 [ms=71] БИЛЕТ student=5 ticket=2 preparation=3
+EVENT 15 [ms=73] ПОДКЛЮЧЕНИЕ role=STUDENT id=5
+EVENT 16 [ms=75] БИЛЕТ student=6 ticket=1 preparation=3
+EVENT 17 [ms=76] ПОДКЛЮЧЕНИЕ role=STUDENT id=6
+EVENT 18 [ms=78] ОЧЕРЕДЬ student=1 size=1 capacity=3
+EVENT 19 [ms=79] ПРОВЕРКА teacher=1 student=1 job=1
+EVENT 20 [ms=82] ГОТОВ student=2
+EVENT 21 [ms=83] ОЧЕРЕДЬ student=2 size=1 capacity=3
+EVENT 22 [ms=88] ПРОВЕРКА teacher=2 student=2 job=2
+EVENT 23 [ms=91] ГОТОВ student=3
+EVENT 24 [ms=93] ОЧЕРЕДЬ student=3 size=1 capacity=3
+EVENT 25 [ms=96] СТУДЕНТ id=1 ticket=4 state=checking teacher=1 grade=0
+EVENT 26 [ms=97] СТУДЕНТ id=2 ticket=6 state=checking teacher=2 grade=0
+EVENT 27 [ms=99] СТУДЕНТ id=3 ticket=3 state=queued teacher=0 grade=0
+EVENT 28 [ms=100] СТУДЕНТ id=4 ticket=5 state=preparing teacher=0 grade=0
+EVENT 29 [ms=102] СТУДЕНТ id=5 ticket=2 state=preparing teacher=0 grade=0
+EVENT 30 [ms=104] СТУДЕНТ id=6 ticket=1 state=preparing teacher=0 grade=0
+EVENT 31 [ms=106] ИТОГ reason=interrupted admitted=6 completed=0 unfinished=6 rejected=0 peak_queue=1 waited=0 average=0.00
