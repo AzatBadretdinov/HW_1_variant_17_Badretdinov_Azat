@@ -1,0 +1,24 @@
+23 scenarios passed on Linux UDP.
+normal
+queue_fixed
+shortage
+empty
+no_tickets
+timeout
+missing_participant
+capacity
+monitor_reconnect
+server_signal_2
+server_signal_15
+teacher_reconnect
+student_reconnect
+offline_result
+protocol_validation
+lossy_network
+lossy_shutdown
+stress_1
+stress_2
+stress_3
+network_interface
+invalid_options_4_cases
+unavailable_server_3_roles

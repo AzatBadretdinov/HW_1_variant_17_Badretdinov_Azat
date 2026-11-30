@@ -1,0 +1,68 @@
+SNAPSHOT 1 students=6 teachers=2 completed=0 queue=0/3
+STATE student=1 ticket=4 state=new teacher=0 grade=0 online=0
+STATE student=2 ticket=6 state=new teacher=0 grade=0 online=0
+STATE student=3 ticket=3 state=new teacher=0 grade=0 online=0
+STATE student=4 ticket=5 state=new teacher=0 grade=0 online=0
+STATE student=5 ticket=2 state=new teacher=0 grade=0 online=0
+STATE student=6 ticket=1 state=new teacher=0 grade=0 online=0
+STATE teacher=1 student=0 online=0
+STATE teacher=2 student=0 online=0
+END_SNAPSHOT 1
+EVENT 2 [ms=49] ПОДКЛЮЧЕНИЕ role=WATCH id=0
+EVENT 3 [ms=52] ПОДКЛЮЧЕНИЕ role=TEACHER id=1
+EVENT 4 [ms=54] ПОДКЛЮЧЕНИЕ role=TEACHER id=2
+EVENT 5 [ms=62] БИЛЕТ student=1 ticket=4 preparation=2
+EVENT 6 [ms=63] ПОДКЛЮЧЕНИЕ role=STUDENT id=1
+EVENT 7 [ms=64] БИЛЕТ student=2 ticket=6 preparation=3
+EVENT 8 [ms=65] ПОДКЛЮЧЕНИЕ role=STUDENT id=2
+EVENT 9 [ms=67] БИЛЕТ student=3 ticket=3 preparation=2
+EVENT 10 [ms=68] ПОДКЛЮЧЕНИЕ role=STUDENT id=3
+EVENT 11 [ms=70] БИЛЕТ student=4 ticket=5 preparation=4
+EVENT 12 [ms=71] ПОДКЛЮЧЕНИЕ role=STUDENT id=4
+EVENT 13 [ms=72] БИЛЕТ student=5 ticket=2 preparation=3
+EVENT 14 [ms=73] ПОДКЛЮЧЕНИЕ role=STUDENT id=5
+EVENT 15 [ms=74] БИЛЕТ student=6 ticket=1 preparation=3
+EVENT 16 [ms=76] ПОДКЛЮЧЕНИЕ role=STUDENT id=6
+EVENT 17 [ms=285] ГОТОВ student=3
+EVENT 18 [ms=287] ГОТОВ student=1
+EVENT 19 [ms=289] ОЧЕРЕДЬ student=1 size=1 capacity=3
+EVENT 20 [ms=293] ОЧЕРЕДЬ student=3 size=2 capacity=3
+EVENT 21 [ms=296] ПРОВЕРКА teacher=1 student=1 job=1
+EVENT 22 [ms=299] ПРОВЕРКА teacher=2 student=3 job=2
+EVENT 23 [ms=387] ГОТОВ student=2
+EVENT 24 [ms=388] ГОТОВ student=6
+EVENT 25 [ms=389] ГОТОВ student=5
+EVENT 26 [ms=390] ОЧЕРЕДЬ student=2 size=1 capacity=3
+EVENT 27 [ms=393] ОЧЕРЕДЬ student=5 size=2 capacity=3
+EVENT 28 [ms=396] ОЧЕРЕДЬ student=6 size=3 capacity=3
+EVENT 29 [ms=489] ГОТОВ student=4
+EVENT 30 [ms=490] ОЖИДАНИЕ student=4: очередь заполнена
+EVENT 31 [ms=509] ПРОВЕРЕНО teacher=2 student=3 grade=2 job=2
+EVENT 32 [ms=513] ПРОВЕРЕНО teacher=1 student=1 grade=2 job=1
+EVENT 33 [ms=517] ПРОВЕРКА teacher=1 student=2 job=3
+EVENT 34 [ms=521] ПРОВЕРКА teacher=2 student=5 job=4
+EVENT 35 [ms=523] ОЧЕРЕДЬ student=4 size=2 capacity=3
+EVENT 36 [ms=527] ОЦЕНКА student=1 grade=2
+EVENT 37 [ms=530] ОЦЕНКА student=3 grade=2
+EVENT 38 [ms=533] ОТКЛЮЧЕНИЕ role=student id=1
+EVENT 39 [ms=535] ОТКЛЮЧЕНИЕ role=student id=3
+EVENT 40 [ms=742] ПРОВЕРЕНО teacher=1 student=2 grade=3 job=3
+EVENT 41 [ms=744] ПРОВЕРЕНО teacher=2 student=5 grade=5 job=4
+EVENT 42 [ms=746] ПРОВЕРКА teacher=1 student=6 job=5
+EVENT 43 [ms=752] ПРОВЕРКА teacher=2 student=4 job=6
+EVENT 44 [ms=754] ОЦЕНКА student=2 grade=3
+EVENT 45 [ms=756] ОЦЕНКА student=5 grade=5
+EVENT 46 [ms=759] ОТКЛЮЧЕНИЕ role=student id=2
+EVENT 47 [ms=763] ОТКЛЮЧЕНИЕ role=student id=5
+EVENT 48 [ms=971] ПРОВЕРЕНО teacher=1 student=6 grade=2 job=5
+EVENT 49 [ms=973] ПРОВЕРЕНО teacher=2 student=4 grade=5 job=6
+EVENT 50 [ms=986] ОЦЕНКА student=6 grade=2
+EVENT 51 [ms=988] ОЦЕНКА student=4 grade=5
+EVENT 52 [ms=990] СТУДЕНТ id=1 ticket=4 state=done teacher=1 grade=2
+EVENT 53 [ms=994] СТУДЕНТ id=2 ticket=6 state=done teacher=1 grade=3
+EVENT 54 [ms=997] СТУДЕНТ id=3 ticket=3 state=done teacher=2 grade=2
+EVENT 55 [ms=1000] СТУДЕНТ id=4 ticket=5 state=done teacher=2 grade=5
+EVENT 56 [ms=1001] СТУДЕНТ id=5 ticket=2 state=done teacher=2 grade=5
+EVENT 57 [ms=1003] СТУДЕНТ id=6 ticket=1 state=done teacher=1 grade=2
+EVENT 58 [ms=1005] ИТОГ reason=complete admitted=6 completed=6 unfinished=0 rejected=0 peak_queue=3 waited=1 average=3.17
+BYE complete

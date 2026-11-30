@@ -1,0 +1,7 @@
+/exam-server
+/exam-student
+/exam-teacher
+/exam-monitor
+/exam.log
+/results/demo/
+!/results/sample_*.log

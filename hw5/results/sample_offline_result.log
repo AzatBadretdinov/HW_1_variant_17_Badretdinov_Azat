@@ -1,0 +1,13 @@
+EVENT 1 [ms=4] LISTEN host=127.0.0.1 port=42867 students=1 teachers=1 tickets=6 queue=3 seed=17 unit_ms=10
+EVENT 2 [ms=20] БИЛЕТ student=1 ticket=4 preparation=2
+EVENT 3 [ms=22] ПОДКЛЮЧЕНИЕ role=STUDENT id=1
+EVENT 4 [ms=24] ПОДКЛЮЧЕНИЕ role=TEACHER id=1
+EVENT 5 [ms=27] ГОТОВ student=1
+EVENT 6 [ms=28] ОЧЕРЕДЬ student=1 size=1 capacity=3
+EVENT 7 [ms=29] ПРОВЕРКА teacher=1 student=1 job=1
+EVENT 8 [ms=641] ПРОВЕРЕНО teacher=1 student=1 grade=2 job=1
+EVENT 9 [ms=2532] ОТКЛЮЧЕНИЕ role=student id=1
+EVENT 10 [ms=2544] ПОДКЛЮЧЕНИЕ role=STUDENT id=1
+EVENT 11 [ms=2545] ОЦЕНКА student=1 grade=2
+EVENT 12 [ms=2546] СТУДЕНТ id=1 ticket=4 state=done teacher=1 grade=2
+EVENT 13 [ms=2546] ИТОГ reason=complete admitted=1 completed=1 unfinished=0 rejected=0 peak_queue=1 waited=0 average=2.00
